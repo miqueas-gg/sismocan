@@ -1,6 +1,6 @@
 {
   "type": "gps_deformation",
-  "updated": "2026-12-05T00:24:08.660086Z",
+  "updated": "2026-12-06T00:22:09.868331Z",
   "stations": [
     {
       "zone": "el-hierro",
@@ -13,8 +13,16 @@
       "zone": "la-palma",
       "id": "LPAL",
       "name": "La Palma",
-      "status": "error",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "status": "stale",
+      "source": "EUREF EPN (LPAL_81701M001.dat)",
+      "lastDate": "2026-01-10",
+      "lastUpMm": 1.3,
+      "dataAgeDays": 330,
+      "trend30dMmPerDay": -0.184,
+      "trend90dMmPerDay": 0.0249,
+      "direction": "stable",
+      "alertLevel": 0,
+      "nPoints": 8839
     },
     {
       "zone": "tenerife",
@@ -24,7 +32,7 @@
       "source": "EUREF EPN (IZAN_31309M002.dat)",
       "lastDate": "2026-01-10",
       "lastUpMm": 3.2,
-      "dataAgeDays": 329,
+      "dataAgeDays": 330,
       "trend30dMmPerDay": 0.1186,
       "trend90dMmPerDay": -0.0049,
       "direction": "stable",
