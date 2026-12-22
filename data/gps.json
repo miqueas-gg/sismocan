@@ -1,6 +1,6 @@
 {
   "type": "gps_deformation",
-  "updated": "2026-12-21T00:20:21.260247Z",
+  "updated": "2026-12-22T00:18:38.208816Z",
   "stations": [
     {
       "zone": "el-hierro",
@@ -15,14 +15,14 @@
       "name": "La Palma",
       "status": "stale",
       "source": "EUREF EPN (LPAL_81701M001.dat)",
-      "lastDate": "2026-01-10",
-      "lastUpMm": 1.3,
-      "dataAgeDays": 345,
-      "trend30dMmPerDay": -0.184,
-      "trend90dMmPerDay": 0.0249,
+      "lastDate": "2026-08-08",
+      "lastUpMm": -5.9,
+      "dataAgeDays": 136,
+      "trend30dMmPerDay": -0.1415,
+      "trend90dMmPerDay": -0.0563,
       "direction": "stable",
       "alertLevel": 0,
-      "nPoints": 8839
+      "nPoints": 9049
     },
     {
       "zone": "tenerife",
@@ -30,14 +30,14 @@
       "name": "Tenerife",
       "status": "stale",
       "source": "EUREF EPN (IZAN_31309M002.dat)",
-      "lastDate": "2026-01-10",
-      "lastUpMm": 3.2,
-      "dataAgeDays": 345,
-      "trend30dMmPerDay": 0.1186,
-      "trend90dMmPerDay": -0.0049,
+      "lastDate": "2026-08-08",
+      "lastUpMm": 0.1,
+      "dataAgeDays": 136,
+      "trend30dMmPerDay": -0.0941,
+      "trend90dMmPerDay": -0.0404,
       "direction": "stable",
       "alertLevel": 0,
-      "nPoints": 6335
+      "nPoints": 6541
     }
   ]
 }
