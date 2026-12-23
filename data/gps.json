@@ -1,6 +1,6 @@
 {
   "type": "gps_deformation",
-  "updated": "2026-12-22T00:18:38.208816Z",
+  "updated": "2026-12-23T00:18:21.340074Z",
   "stations": [
     {
       "zone": "el-hierro",
@@ -17,7 +17,7 @@
       "source": "EUREF EPN (LPAL_81701M001.dat)",
       "lastDate": "2026-08-08",
       "lastUpMm": -5.9,
-      "dataAgeDays": 136,
+      "dataAgeDays": 137,
       "trend30dMmPerDay": -0.1415,
       "trend90dMmPerDay": -0.0563,
       "direction": "stable",
@@ -32,7 +32,7 @@
       "source": "EUREF EPN (IZAN_31309M002.dat)",
       "lastDate": "2026-08-08",
       "lastUpMm": 0.1,
-      "dataAgeDays": 136,
+      "dataAgeDays": 137,
       "trend30dMmPerDay": -0.0941,
       "trend90dMmPerDay": -0.0404,
       "direction": "stable",
